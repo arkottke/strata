@@ -3,7 +3,7 @@
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Build Status](https://travis-ci.org/arkottke/strata.svg?branch=master)](https://travis-ci.org/arkottke/strata)
 [![Build status](https://ci.appveyor.com/api/projects/status/cpgr2vsh1re8c35x/branch/master?svg=true)](https://ci.appveyor.com/project/arkottke/strata/branch/master)
-[![DOI](https://zenodo.org/badge/49243972.svg)](https://zenodo.org/badge/latestdoi/49243972)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1069651.svg)](https://doi.org/10.5281/zenodo.1069651)
 
 
 Equivalent linear site response with random vibration theory, site property
@@ -44,8 +44,10 @@ When citing Strata, refer to either the technical manual:
 > Strata." Report No.: 2008/10. Pacific Earthquake Engineering Research Center,
 > University of California, Berkeley.
 
-or the [DOI](https://zenodo.org/badge/latestdoi/49243972) of the release and
-this website.
+or the software DOI,
+[10.5281/zenodo.1069651](https://doi.org/10.5281/zenodo.1069651), and this
+website. That DOI resolves to the latest release; to cite a specific release,
+use the DOI listed for that version on Zenodo.
 
 ## Building
 
